@@ -5,6 +5,14 @@ from django.shortcuts import render, redirect, get_object_or_404
 from .models import Categoria, Producto
 from .forms import CategoriaForm, ProductoForm
 
+
+# --------------------------
+# HOME
+# --------------------------
+
+def home(request):
+    return render(request, "home.html")
+
 # --------------------------
 # CATEGORIAS
 # --------------------------
